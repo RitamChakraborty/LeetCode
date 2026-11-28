@@ -3,7 +3,7 @@ package _16_3sum_closest;
 import java.util.Arrays;
 
 /**
- * Sorting & Two Pointers: We don't need to worry if the current sum is contributing to the solution or not. Because
+ * Sorting / Two Pointers / Greedy: We don't need to worry if the current sum is contributing to the solution or not. Because
  * we only care about the minimum difference. Rest of the solution is like 3sum.
  * Time: O(N^2)
  * Space: O(1)

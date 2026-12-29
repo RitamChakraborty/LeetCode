@@ -26,7 +26,7 @@ class Solution {
 
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < m; j++) {
-                int current = longestIncreasingPath(i, a, m, n, -1, matrix, visited);
+                int current = longestIncreasingPath(i, j, m, n, -1, matrix, visited);
                 max = Integer.max(max, current);
             }
         }
